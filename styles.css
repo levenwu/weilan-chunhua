@@ -225,6 +225,22 @@ h2 { font-size: clamp(34px, 4.2vw, 55px); line-height: 1.16; letter-spacing: -.0
 .service-card li + li { margin-top: 5px; }
 .service-card li::marker { color: #4161c6; }
 
+.service-download {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 4px;
+  min-height: 44px;
+  margin-top: 10px;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.service-download:hover { color: var(--blue-dark); }
+
 .visit { background: var(--blue-dark); color: white; }
 
 .visit-inner {
