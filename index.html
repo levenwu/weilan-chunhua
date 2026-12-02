@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="深圳市蔚蓝春华科技有限公司面向学生和家长，介绍出国留学服务、学生家教、AI科创学习与比赛、择校与专业选择、实习就业指导。来访地址：深圳市南山区明亮科技园4栋308室。">
-  <meta name="theme-color" content="#f8f7f1">
-  <title>蔚蓝春华｜学习、升学与职业探索</title>
+  <meta name="description" content="深圳市蔚蓝春华科技有限公司面向学生与家长，提供出国留学、学生家教、AI科创学习与比赛、择校与专业选择、实习就业指导的咨询信息。">
+  <meta name="theme-color" content="#ffffff">
+  <title>蔚蓝春华｜学习、升学与职业规划</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="site.js?v=2" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -21,105 +21,223 @@
           <span>深圳市蔚蓝春华科技有限公司</span>
         </span>
       </a>
-      <nav class="nav" aria-label="主导航">
-        <a class="nav-home" href="#top">首页</a>
-        <a href="#services">服务介绍</a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"></span> 菜单
+      </button>
+      <nav class="nav" id="site-nav" aria-label="主导航">
+        <a href="#services">服务项目</a>
+        <a href="#stages">咨询阶段</a>
+        <a href="#worksheet">留学规划单</a>
         <a class="nav-visit" href="#visit">来访指引 <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="shell hero" aria-labelledby="hero-title">
-      <div class="hero-content">
-        <p class="kicker">面向学生与家长的教育服务</p>
-        <h1 id="hero-title">把下一步，<br><em>想清楚。</em></h1>
-        <p class="hero-lead">从日常学习、升学与留学，到科创实践和实习求职，和学生及家长一起梳理问题、比较选择。</p>
-        <div class="actions">
-          <a class="button button-primary" href="#visit">查看来访路线 <span aria-hidden="true">↓</span></a>
-          <a class="button button-outline" href="#services">了解服务</a>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content shell">
+        <p class="eyebrow">面向学生与家长</p>
+        <h1 id="hero-title">学习、升学与<br>职业规划服务</h1>
+        <p class="hero-lead">从日常学习、AI 科创，到择校留学与实习求职。带着具体问题来，一起比较选择，理清下一步。</p>
+        <div class="actions hero-actions">
+          <a class="button button-accent" href="#visit">查看来访路线 <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#services">了解五项服务 <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <figure class="hero-image">
-        <img src="assets/study-together.jpg" width="1280" height="1024" alt="三位学生围坐在书桌旁讨论学习项目" fetchpriority="high">
+      <figure class="hero-media">
+        <picture>
+          <source srcset="assets/learning-banner-mobile.jpg" media="(max-width: 720px)" width="740" height="475">
+          <img src="assets/learning-banner.jpg" width="1962" height="801" alt="两位学生在窗边比较笔记与学习资料" fetchpriority="high">
+        </picture>
         <figcaption>学习场景示意</figcaption>
       </figure>
     </section>
 
-    <section class="services" id="services" aria-labelledby="services-title">
+    <section class="services section" id="services" aria-labelledby="services-title">
       <div class="shell">
         <header class="section-heading">
           <h2 id="services-title">五项服务</h2>
-          <p>按你目前的需求，找到可以一起讨论的问题。</p>
+          <p>从当前遇到的学习或选择问题出发，看看可以准备什么、讨论什么。</p>
         </header>
         <div class="service-grid">
-          <article class="service-card">
+          <article class="service-card" id="study-abroad">
             <h3>出国留学服务</h3>
-            <p>适合正在考虑海外升学，或已确定大致方向、需要梳理申请步骤的学生和家长。</p>
-            <h4>可讨论的问题</h4>
-            <ul>
-              <li>如何比较留学地区、院校与项目？</li>
-              <li>语言考试与申请节点怎样安排？</li>
-              <li>申请材料要准备什么，先做哪些？</li>
-            </ul>
-            <a class="service-download" href="assets/study-abroad-first-consultation.pdf" download="留学首次咨询规划单.pdf">下载《留学首次咨询规划单》 <span aria-hidden="true">↓</span></a>
+            <dl>
+              <dt>适合人群</dt><dd>考虑海外本科或研究生升学，或已经有意向、需要理清申请顺序的学生与家长。</dd>
+              <dt>准备材料</dt><dd>已有的成绩或课程清单、语言考试进度，以及感兴趣的地区和入学时间。</dd>
+              <dt>具体服务</dt><dd>比较地区与项目方向，梳理语言考试、材料准备和申请节点，记录待向院校核实的问题。</dd>
+              <dt>交付示例</dt><dd>两类项目对照表，附先修要求、申请材料和下一步任务。</dd>
+            </dl>
+            <a class="text-link" href="#worksheet">查看规划单填写示例 <span aria-hidden="true">↓</span></a>
           </article>
-          <article class="service-card">
+          <article class="service-card" id="tutoring">
             <h3>学生家教</h3>
-            <p>适合在日常学习中遇到具体困难、想补足基础，或希望调整学习节奏的学生。</p>
-            <h4>可讨论的问题</h4>
-            <ul>
-              <li>目前哪些知识点或题型容易卡住？</li>
-              <li>怎样根据学生的时间安排辅导频次？</li>
-              <li>如何记录错题和复盘阶段目标？</li>
-            </ul>
+            <dl>
+              <dt>适合人群</dt><dd>在某些知识点或题型上经常卡住，或希望建立学习节奏的学生。</dd>
+              <dt>准备材料</dt><dd>近期有代表性的作业或错题、课内学习进度，以及每周可用于练习的时间。</dd>
+              <dt>具体服务</dt><dd>分析错题原因，讨论需要复习的知识点、练习频次和阶段复盘的方法。</dd>
+              <dt>交付示例</dt><dd>一周学习安排，包含两类重点题型、一项错题记录任务和一次自测。</dd>
+            </dl>
           </article>
-          <article class="service-card">
-            <h3>AI科创学习与比赛</h3>
-            <p>适合想了解AI基础、动手做科创项目，或准备参加相关比赛的学生。</p>
-            <h4>可讨论的问题</h4>
-            <ul>
-              <li>按现有基础可以从哪些工具或项目入门？</li>
-              <li>怎样确定选题、制作原型并记录过程？</li>
-              <li>怎样理解比赛规则、安排任务和准备展示？</li>
-            </ul>
+          <article class="service-card" id="ai-projects">
+            <h3>AI 科创学习与比赛</h3>
+            <dl>
+              <dt>适合人群</dt><dd>想接触 AI 工具、动手做科创项目，或正在准备相关比赛的学生。</dd>
+              <dt>准备材料</dt><dd>已有编程或工具使用经验、项目想法或原型。已有比赛意向时可带主办方规则。</dd>
+              <dt>具体服务</dt><dd>讨论选题、原型和测试方法，核对比赛提交要求，梳理项目记录和展示要点。</dd>
+              <dt>交付示例</dt><dd>原型任务清单与展示提纲，标明需要验证的两项功能。</dd>
+            </dl>
           </article>
-          <article class="service-card service-card-wide">
+          <article class="service-card service-card-wide" id="school-choice">
             <h3>择校与专业选择</h3>
-            <p>适合面临升学选择、在不同学校或专业之间犹豫的学生和家长。</p>
-            <h4>可讨论的问题</h4>
-            <ul>
-              <li>如何结合兴趣、学科基础与预算缩小范围？</li>
-              <li>学校的课程设置、培养方式与实践机会有何差异？</li>
-              <li>怎样查阅招生要求，整理备选方案？</li>
-            </ul>
+            <dl>
+              <dt>适合人群</dt><dd>面临升学、方向未定，或需要在几所学校与多个专业之间取舍的学生和家长。</dd>
+              <dt>准备材料</dt><dd>感兴趣的课程、学科基础、备选学校或专业，以及对地区和学习方式的偏好。</dd>
+              <dt>具体服务</dt><dd>按课程内容、选科或招生条件、实践机会比较选项，整理应以校方公开信息核实的事项。</dd>
+              <dt>交付示例</dt><dd>学校与专业对照表，列出优先考虑的条件、备选项及待核实信息。</dd>
+            </dl>
           </article>
-          <article class="service-card service-card-wide">
+          <article class="service-card service-card-wide" id="career">
             <h3>实习就业指导</h3>
-            <p>适合准备首次实习、毕业求职，或想了解岗位方向的在校生和应届毕业生。</p>
-            <h4>可讨论的问题</h4>
-            <ul>
-              <li>哪些岗位与已有课程、项目经历相符？</li>
-              <li>简历怎样呈现项目中的具体贡献？</li>
-              <li>如何规划投递节奏，准备常见面试问题？</li>
-            </ul>
+            <dl>
+              <dt>适合人群</dt><dd>准备首次实习、毕业求职，或想了解岗位方向的在校生和应届毕业生。</dd>
+              <dt>准备材料</dt><dd>已有简历或经历提纲、感兴趣的岗位描述，以及可实习或入职的时间。</dd>
+              <dt>具体服务</dt><dd>比较岗位要求，梳理项目贡献和简历表达，练习常见面试问题并安排投递顺序。</dd>
+              <dt>交付示例</dt><dd>一张岗位匹配表、简历修改要点和一组面试练习题。</dd>
+            </dl>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="visit" id="visit" aria-labelledby="visit-title">
+    <section class="stages section" id="stages" aria-labelledby="stages-title">
+      <div class="shell">
+        <header class="section-heading">
+          <h2 id="stages-title">咨询怎么进行</h2>
+          <p>根据问题所处的阶段，准备材料并确认下一步。</p>
+        </header>
+        <div class="stage-tabs" role="tablist" aria-label="咨询阶段" hidden>
+          <button type="button" role="tab" id="tab-prepare" aria-controls="stage-prepare" aria-selected="true">梳理需求</button>
+          <button type="button" role="tab" id="tab-compare" aria-controls="stage-compare" aria-selected="false" tabindex="-1">比较方向</button>
+          <button type="button" role="tab" id="tab-plan" aria-controls="stage-plan" aria-selected="false" tabindex="-1">安排下一步</button>
+        </div>
+        <div class="stage-panels">
+          <section class="stage-panel" id="stage-prepare">
+            <div class="stage-content">
+              <p class="stage-context">来访前</p>
+              <h3>先写下一个最想解决的问题</h3>
+              <p>可以从现在的学习阶段、感兴趣的方向和已有资料说起。方向还不明确时，先记下疑问就可以。</p>
+              <ul>
+                <li>记录目前遇到的困难或正在做的选择。</li>
+                <li>挑选相关的课程、作业、项目或简历资料。</li>
+              </ul>
+              <a class="text-link" href="#worksheet">参考规划单示例 <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="stage-image">
+              <img src="assets/planning-desk.jpg" width="1000" height="750" alt="在书桌上准备纸张、笔和笔记本" loading="lazy">
+              <figcaption>资料准备示意</figcaption>
+            </figure>
+          </section>
+          <section class="stage-panel" id="stage-compare">
+            <div class="stage-content">
+              <p class="stage-context">面谈时</p>
+              <h3>把备选方向放在一起比较</h3>
+              <p>围绕学生的兴趣、已有基础、时间与资源，从具体条件理解不同选择。</p>
+              <ul>
+                <li>用相同的标准比较两个可能的项目、学习安排或岗位方向。</li>
+                <li>写下选择理由，同时标出需要另行核实的信息。</li>
+              </ul>
+              <a class="text-link" href="#services">查看各项服务可讨论的问题 <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure class="stage-image">
+              <img src="assets/study-together.jpg" width="1280" height="1024" alt="三位学生围坐讨论笔记和项目资料" loading="lazy">
+              <figcaption>交流场景示意</figcaption>
+            </figure>
+          </section>
+          <section class="stage-panel" id="stage-plan">
+            <div class="stage-content">
+              <p class="stage-context">面谈结束前</p>
+              <h3>记下下一步要做的事</h3>
+              <p>把讨论变成一两项可以执行的任务，约定由谁准备、什么时候确认。</p>
+              <ul>
+                <li>先做会影响选择的事项，例如查证先修要求。</li>
+                <li>整理下次讨论需要带来的资料和仍待回答的问题。</li>
+              </ul>
+              <a class="text-link" href="#visit">查看来访路线 <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="stage-checklist">
+              <p>下一步清单示例</p>
+              <ul>
+                <li><strong>整理近期课程清单</strong><span>学生 · 本周末前</span></li>
+                <li><strong>汇总需要核实的问题</strong><span>学生和家长 · 下次沟通前</span></li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="worksheet section" id="worksheet" aria-labelledby="worksheet-title">
+      <div class="shell worksheet-grid">
+        <header class="worksheet-intro">
+          <h2 id="worksheet-title">留学首次咨询规划单</h2>
+          <p>来访前填已有信息，面谈时比较两个方向，最后记下谁来准备哪些资料。下面是一份虚构情境的填写示例。</p>
+          <a class="button button-primary" href="assets/study-abroad-first-consultation.pdf" download="留学首次咨询规划单.pdf">下载空白规划单 PDF <span aria-hidden="true">↓</span></a>
+        </header>
+        <article class="sample" aria-labelledby="sample-title">
+          <header class="sample-header">
+            <h3 id="sample-title">填写示例</h3>
+          </header>
+          <div class="sample-content">
+            <section>
+              <h4>来访前填写</h4>
+              <dl class="sample-fields">
+                <div><dt>目前年级或就读阶段</dt><dd>本科大三</dd></div>
+                <div><dt>希望哪一年、哪一季入学</dt><dd>2028 年秋季</dd></div>
+                <div><dt>感兴趣的国家、地区或专业</dt><dd>数据分析、信息管理</dd></div>
+                <div><dt>比较学校最看重什么</dt><dd>课程内容和实践机会</dd></div>
+              </dl>
+              <p class="sample-question"><strong>最想解决的问题</strong> 现有统计与编程课程分别适合哪些项目？</p>
+            </section>
+            <section>
+              <h4>面谈时比较两个方向</h4>
+              <table class="sample-table">
+                <thead><tr><th scope="col">比较项目</th><th scope="col">方向一</th><th scope="col">方向二</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">院校与专业</th><td>数据分析类项目</td><td>信息管理类项目</td></tr>
+                  <tr><th scope="row">适合我的理由</th><td>喜欢整理和解释数据</td><td>想了解信息系统与业务协作</td></tr>
+                  <tr><th scope="row">要向院校核实的问题</th><td>是否要求特定统计课程？</td><td>是否需要编程课或相关经历？</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section>
+              <h4>离开前记下下一步</h4>
+              <table class="sample-table sample-tasks">
+                <thead><tr><th scope="col">要做的事</th><th scope="col">谁来做</th><th scope="col">何时完成</th></tr></thead>
+                <tbody>
+                  <tr><td>整理成绩单和课程说明</td><td>学生</td><td>本周末前</td></tr>
+                  <tr><td>列出两类项目的先修问题</td><td>学生与家长</td><td>下次沟通前</td></tr>
+                </tbody>
+              </table>
+              <p class="sample-question"><strong>下次沟通前要带齐的材料</strong> 课程清单、意向项目页面与待核实问题。</p>
+            </section>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit" aria-labelledby="visit-title">
       <div class="shell visit-inner">
         <div class="visit-intro">
-          <h2 id="visit-title">来访指引</h2>
-          <p>在地图中搜索深圳市南山区的明亮科技园。到达园区后，请按楼栋标识前往4栋308室。</p>
+          <h2 id="visit-title">来访路线</h2>
+          <p>在地图中搜索深圳市南山区的明亮科技园。进入园区后，按楼栋标识前往 4 栋 308 室。</p>
         </div>
         <div class="address-card">
           <p class="address-label"><span class="pin" aria-hidden="true"></span> 来访地址</p>
           <address id="visit-address">深圳市南山区明亮科技园4栋308室</address>
           <div class="actions address-actions">
             <a class="button button-primary" href="https://api.map.baidu.com/place/search?query=%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%8D%97%E5%B1%B1%E5%8C%BA%E6%98%8E%E4%BA%AE%E7%A7%91%E6%8A%80%E5%9B%AD&amp;region=%E6%B7%B1%E5%9C%B3%E5%B8%82&amp;output=html&amp;src=weilan-chunhua" target="_blank" rel="noopener noreferrer">百度地图搜索 <span aria-hidden="true">↗</span><span class="visually-hidden">（在新标签页打开）</span></a>
-            <button class="button button-outline" id="copy-address" type="button" hidden>复制地址</button>
+            <button class="button button-outline" id="copy-address" type="button" hidden>复制完整地址</button>
           </div>
           <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         </div>
