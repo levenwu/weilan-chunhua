@@ -248,6 +248,9 @@ figcaption {
 .pin { display: grid; place-items: center; width: 13px; height: 13px; margin: 0 2px 3px; border: 1.5px solid currentColor; border-radius: 50% 50% 50% 12%; transform: rotate(-45deg); }
 .pin::after { content: ""; width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
 address { margin: 9px 0 18px; color: #142d52; font-size: clamp(22px, 2.4vw, 33px); line-height: 1.4; font-weight: 750; font-style: normal; letter-spacing: -.026em; user-select: text; overflow-wrap: anywhere; }
+.visit-phone { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: -7px 0 12px; color: var(--muted); font-size: 14px; }
+.visit-phone a { display: inline-flex; align-items: center; min-height: 44px; color: var(--blue); font-size: clamp(20px, 2vw, 24px); line-height: 1.2; font-weight: 750; text-decoration: underline; text-underline-offset: .22em; }
+.visit-phone a:hover { color: var(--navy); }
 .copy-status { min-height: 1.6em; margin-top: 7px; color: var(--muted); font-size: 13px; }
 .site-footer { color: var(--muted); font-size: 13px; }
 .footer-inner { min-height: 76px; }
